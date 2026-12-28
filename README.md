@@ -6,7 +6,7 @@
 
 10 Godot 4 demos in one mobile app: UI controls, tweens, particles, 2D and 3D physics, 2D lights and shadows, shaders, PBR materials, multi-touch and motion sensors, and a synthesizer.<br/>
 Everything is plain GDScript that builds its own nodes, so each demo is one readable file.<br/>
-Exports to an iOS project that builds and runs on iPhone from Windows, Linux or macOS with [KXBuild](https://github.com/kxbuild/kxbuild).
+Exports to an iOS project that builds and runs on iPhone from Windows, Linux or macOS with [KXBuild](https://github.com/ikxapp/kxbuild).
 
 <img src="docs/screenshots/home.png" width="280" alt="Godot Gallery on iPhone" />
 
@@ -33,10 +33,10 @@ The project uses the Mobile renderer and Godot 4.7.
 
 ## Run it on an iPhone
 
-You need the Godot 4.7 editor with its export templates installed, KXBuild ([install guide](https://github.com/kxbuild/kxbuild#-install)) and [signing](https://github.com/kxbuild/kxbuild#-signing) set up.
+You need the Godot 4.7 editor with its export templates installed, KXBuild ([install guide](https://github.com/ikxapp/kxbuild#-install)) and [signing](https://github.com/ikxapp/kxbuild#-signing) set up.
 
 ```shell
-git clone https://github.com/kxbuild/godot-gallery.git
+git clone https://github.com/ikxapp/godot-gallery.git
 cd godot-gallery
 
 # Export the iOS project into export/ (or use Project > Export > iOS in the editor)
@@ -70,14 +70,14 @@ To add a demo, write a script in `demos/` that extends `Control`, `Node2D` or `N
 
 ## Related repositories
 
-- [**KXBuild**](https://github.com/kxbuild/kxbuild): build, run and publish iOS apps from Windows, Linux or macOS, on the command line or in VS Code
-- [SwiftUI Gallery](https://github.com/kxbuild/swift-gallery): 15 SwiftUI demos: controls, lists, animation, gestures, Swift Charts, MapKit, SwiftData
-- [UIKit Gallery (Objective-C)](https://github.com/kxbuild/objc-gallery): 14 UIKit demos in Objective-C, every view built in code
-- [Flutter Gallery](https://github.com/kxbuild/flutter-gallery): Material and Cupertino widgets plus four complete sample apps
-- [React Native Gallery](https://github.com/kxbuild/react-native-gallery): 16 demos of React Native's built-in components and APIs
-- [Expo Gallery](https://github.com/kxbuild/expo-gallery): 22 Expo SDK modules: camera, sensors, location, SQLite and more
-- [Unity Gallery](https://github.com/kxbuild/unity-gallery): 10 Unity 6 demos exported to iOS
-- [KXBuild App Templates](https://github.com/kxbuild/kxbuild-app-templates): Project and target templates for `kxbuild project create` and `add-target`
+- [**KXBuild**](https://github.com/ikxapp/kxbuild): build, run and publish iOS apps from Windows, Linux or macOS, on the command line or in VS Code
+- [SwiftUI Gallery](https://github.com/ikxapp/swift-gallery): 15 SwiftUI demos: controls, lists, animation, gestures, Swift Charts, MapKit, SwiftData
+- [UIKit Gallery (Objective-C)](https://github.com/ikxapp/objc-gallery): 14 UIKit demos in Objective-C, every view built in code
+- [Flutter Gallery](https://github.com/ikxapp/flutter-gallery): Material and Cupertino widgets plus four complete sample apps
+- [React Native Gallery](https://github.com/ikxapp/react-native-gallery): 16 demos of React Native's built-in components and APIs
+- [Expo Gallery](https://github.com/ikxapp/expo-gallery): 22 Expo SDK modules: camera, sensors, location, SQLite and more
+- [Unity Gallery](https://github.com/ikxapp/unity-gallery): 10 Unity 6 demos exported to iOS
+- [KXBuild App Templates](https://github.com/ikxapp/kxbuild-app-templates): Project and target templates for `kxbuild project create` and `add-target`
 
 ## License
 
