@@ -6,7 +6,7 @@
 
 10 Godot 4 demos in one mobile app: UI controls, tweens, particles, 2D and 3D physics, 2D lights and shadows, shaders, PBR materials, multi-touch and motion sensors, and a synthesizer.<br/>
 Everything is plain GDScript that builds its own nodes, so each demo is one readable file.<br/>
-Exports to an iOS project that builds and runs on iPhone from Windows, Linux or macOS with [KXBuild](https://github.com/ikxapp/kxbuild).
+Exports to an iOS project that builds and runs on iPhone from Windows, Linux or macOS with [KXApp](https://github.com/ikxapp/kxapp).
 
 <img src="docs/screenshots/home.png" width="280" alt="Godot Gallery on iPhone" />
 
@@ -33,7 +33,7 @@ The project uses the Mobile renderer and Godot 4.7.
 
 ## Run it on an iPhone
 
-You need the Godot 4.7 editor with its export templates installed, KXBuild ([install guide](https://github.com/ikxapp/kxbuild#-install)) and [signing](https://github.com/ikxapp/kxbuild#-signing) set up.
+You need the Godot 4.7 editor with its export templates installed, KXApp ([install guide](https://github.com/ikxapp/kxapp#-install)) and [signing](https://github.com/ikxapp/kxapp#-signing) set up.
 
 ```shell
 git clone https://github.com/ikxapp/godot-gallery.git
@@ -44,12 +44,12 @@ godot --headless --path . --import
 godot --headless --path . --export-debug iOS export/GodotGallery.ipa
 
 # Build, install on the USB-connected iPhone and launch it
-kxbuild run export/GodotGallery.xcodeproj
+kxapp run export/GodotGallery.xcodeproj
 ```
 
-`godot` stands for the Godot editor executable (on Windows, the `_console.exe` build). Export again after changing scripts; the export only writes the Xcode project, KXBuild compiles and signs it.
+`godot` stands for the Godot editor executable (on Windows, the `_console.exe` build). Export again after changing scripts; the export only writes the Xcode project, KXApp compiles and signs it.
 
-The preset's App Store Team ID is a placeholder (`ABCDE12345`): KXBuild signs with the team of the provisioning profile it finds. The bundle identifier is `com.kxbuild.godotgallery`; to use your own, change `application/bundle_identifier` in `export_presets.cfg` and export again.
+The preset's App Store Team ID is a placeholder (`ABCDE12345`): KXApp signs with the team of the provisioning profile it finds. The bundle identifier is `com.kxapp.godotgallery`; to use your own, change `application/bundle_identifier` in `export_presets.cfg` and export again.
 
 To open one demo right away, pass its id as a launch argument, for example `--args "-demo scene3d"`. The ids are in [main.gd](main.gd).
 
@@ -70,14 +70,14 @@ To add a demo, write a script in `demos/` that extends `Control`, `Node2D` or `N
 
 ## Related repositories
 
-- [**KXBuild**](https://github.com/ikxapp/kxbuild): build, run and publish iOS apps from Windows, Linux or macOS, on the command line or in VS Code
+- [**KXApp**](https://github.com/ikxapp/kxapp): build, run and publish iOS apps from Windows, Linux or macOS, on the command line or in VS Code
 - [SwiftUI Gallery](https://github.com/ikxapp/swift-gallery): 15 SwiftUI demos: controls, lists, animation, gestures, Swift Charts, MapKit, SwiftData
 - [UIKit Gallery (Objective-C)](https://github.com/ikxapp/objc-gallery): 14 UIKit demos in Objective-C, every view built in code
 - [Flutter Gallery](https://github.com/ikxapp/flutter-gallery): Material and Cupertino widgets plus four complete sample apps
 - [React Native Gallery](https://github.com/ikxapp/react-native-gallery): 16 demos of React Native's built-in components and APIs
 - [Expo Gallery](https://github.com/ikxapp/expo-gallery): 22 Expo SDK modules: camera, sensors, location, SQLite and more
 - [Unity Gallery](https://github.com/ikxapp/unity-gallery): 10 Unity 6 demos exported to iOS
-- [KXBuild App Templates](https://github.com/ikxapp/kxbuild-app-templates): Project and target templates for `kxbuild project create` and `add-target`
+- [KXApp App Templates](https://github.com/ikxapp/kxapp-app-templates): Project and target templates for `kxapp project create` and `add-target`
 
 ## License
 

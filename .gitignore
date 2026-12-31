@@ -5,6 +5,6 @@
 export/*
 !export/.gdignore
 
-# KXBuild output
+# KXApp output
 build/
 
